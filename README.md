@@ -18,7 +18,7 @@
   <li> Interested in Machine Learning, distributed systems, and scalable software infrastructure</b></li>
   <li> Research focused on deepfake detection using physiological eye-blink patterns</b></li>
   <li>👨‍💻 My Portfolio  <a href="https://devsurafel.github.io" target="_blank" rel="noopener noreferrer">devsurafel.gihub.io</a></li>
-  <li>📫 How to reach me: <a href="mailto:surafelbihrha@gmail.com"><b>Contact</b></a></li>
+  <li>📫 How to reach me: <a href="mailto:surafelbirha@gmail.com"><b>Contact</b></a></li>
   <li>📄 Know about my experiences: <a href="https://devsurafel.github.io/assets/resume/Surafel_Resume.pdf" target="_blank" rel="noopener noreferrer"><b>Resume</b></a></li>
 </ul></p>
 
