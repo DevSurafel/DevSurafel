@@ -1,8 +1,13 @@
 <h1 align="center">Hi, I'm Surafel 👋</h1>
 
 <p align="center">
-  <b>Software engineer · Founder of QEE Technologies</b><br/>
-  Full-stack products, marketplaces and applied machine learning
+  <a href="https://devsurafel.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2EB8A6&center=true&vCenter=true&width=620&lines=Software+Engineer;Founder+of+QEE+Technologies;Full-stack+%C2%B7+Marketplaces+%C2%B7+Applied+ML;Building+for+Ethiopia+%F0%9F%87%AA%F0%9F%87%B9" alt="Software Engineer · Founder of QEE Technologies · Full-stack · Applied ML"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://github.com/DevSurafel/DevSurafel/assets/119774330/2ad203e1-f754-4ed7-8b31-b078517337f9" alt="Coding" width="70%"/>
 </p>
 
 <p align="center">
@@ -50,6 +55,7 @@
       depthwise separable convolutions, evaluated on FaceForensics++.
       <br/><br/>
       <sub><b>Python · TensorFlow · OpenCV · computer vision</b></sub>
+      <br/><a href="https://github.com/DevSurafel/DEEPFAKE-DETECTOR">Code</a> · <a href="https://github.com/DevSurafel/EYE-BLINK-SCREENSHOT">Eye-blink tool</a>
     </td>
     <td width="50%" valign="top">
       <h4>📰 Fake news detection</h4>
@@ -101,6 +107,8 @@
 
 ### 🧰 Tech I work with
 
+<img src="https://raw.githubusercontent.com/dsnehasish74/dsnehasish74/main/techstack.gif" align="right" width="300" alt="Tech stack animation"/>
+
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,solidity&theme=light" alt="Languages"/><br/>
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,angular,flutter,tailwind&theme=light" alt="Frameworks"/><br/>
@@ -108,11 +116,7 @@
   <img src="https://skillicons.dev/icons?i=tensorflow,opencv,git,postman&theme=light" alt="ML and tools"/>
 </p>
 
-### 📈 Activity
-
-Much of my work lives in private repositories, so it isn't public, but it shows in my contribution graph:
-
-<img src="https://raw.githubusercontent.com/DevSurafel/devsurafel.github.io/main/Contributions.png" alt="GitHub contributions" width="100%"/>
+<br clear="right"/>
 
 ---
 
