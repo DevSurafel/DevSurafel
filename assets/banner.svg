@@ -9,14 +9,6 @@
       <stop offset="0" stop-color="#2EB8A6" stop-opacity="0.28"/>
       <stop offset="1" stop-color="#2EB8A6" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="flag" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#078930"/>
-      <stop offset="0.33" stop-color="#078930"/>
-      <stop offset="0.33" stop-color="#FCDD09"/>
-      <stop offset="0.66" stop-color="#FCDD09"/>
-      <stop offset="0.66" stop-color="#DA121A"/>
-      <stop offset="1" stop-color="#DA121A"/>
-    </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#1E3550" stroke-width="1"/>
     </pattern>
@@ -39,7 +31,7 @@
   <rect width="1200" height="400" fill="url(#bg)"/>
   <rect width="1200" height="400" fill="url(#grid)" opacity="0.5"/>
   <rect width="1200" height="400" fill="url(#glow)"/>
-  <rect x="0" y="394" width="1200" height="6" fill="url(#flag)"/>
+  <rect x="0" y="397" width="1200" height="3" fill="#2EB8A6" opacity="0.6"/>
 
   <!-- left: identity -->
   <text x="64" y="72" class="code"><tspan class="kw">const</tspan> engineer = {</text>

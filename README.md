@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://devsurafel.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2EB8A6&center=true&vCenter=true&width=620&lines=Software+Engineer;Founder+of+QEE+Technologies;Full-stack+%C2%B7+Marketplaces+%C2%B7+Applied+ML;Building+for+Ethiopia+%F0%9F%87%AA%F0%9F%87%B9" alt="Software Engineer · Founder of QEE Technologies · Full-stack · Applied ML"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2EB8A6&center=true&vCenter=true&width=620&lines=Software+Engineer;Founder+of+QEE+Technologies;Full-stack+%C2%B7+Marketplaces+%C2%B7+Applied+ML;Building+products+people+trust" alt="Software Engineer · Founder of QEE Technologies · Full-stack · Applied ML"/>
   </a>
 </p>
 
