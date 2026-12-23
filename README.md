@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/DevSurafel/DevSurafel/assets/119774330/2ad203e1-f754-4ed7-8b31-b078517337f9" alt="Coding" width="70%"/>
+  <img src="assets/banner.svg" alt="Surafel Diriba, software engineer and founder of QEE Technologies" width="100%"/>
 </p>
 
 <p align="center">

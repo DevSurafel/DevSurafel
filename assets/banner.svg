@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Surafel Diriba, software engineer and founder of QEE Technologies">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.6" stop-color="#0F1B2E"/>
+      <stop offset="1" stop-color="#10263A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#2EB8A6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2EB8A6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flag" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#078930"/>
+      <stop offset="0.33" stop-color="#078930"/>
+      <stop offset="0.33" stop-color="#FCDD09"/>
+      <stop offset="0.66" stop-color="#FCDD09"/>
+      <stop offset="0.66" stop-color="#DA121A"/>
+      <stop offset="1" stop-color="#DA121A"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1E3550" stroke-width="1"/>
+    </pattern>
+    <style>
+      .t1{font:700 54px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#F2F6FA}
+      .t2{font:600 22px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#2EB8A6}
+      .t3{font:400 18px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#9FB3C8}
+      .code{font:500 16px 'SFMono-Regular',Menlo,Consolas,monospace;fill:#5E7A96}
+      .kw{fill:#C792EA}.str{fill:#C3E88D}.fn{fill:#82AAFF}
+      .link{stroke:#2EB8A6;stroke-width:2;fill:none;stroke-dasharray:6 8;animation:flow 2.4s linear infinite;opacity:.8}
+      .pulse{fill:none;stroke:#2EB8A6;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+      .d1{animation-delay:.6s}.d2{animation-delay:1.2s}.d3{animation-delay:1.8s}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes flow{to{stroke-dashoffset:-28}}
+      @keyframes pulse{0%{transform:scale(.4);opacity:1}100%{transform:scale(2.6);opacity:0}}
+      @keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <rect width="1200" height="400" fill="url(#grid)" opacity="0.5"/>
+  <rect width="1200" height="400" fill="url(#glow)"/>
+  <rect x="0" y="394" width="1200" height="6" fill="url(#flag)"/>
+
+  <!-- left: identity -->
+  <text x="64" y="72" class="code"><tspan class="kw">const</tspan> engineer = {</text>
+  <text x="64" y="170" class="t1">Surafel Diriba</text>
+  <text x="64" y="214" class="t2">Software Engineer · Founder of QEE Technologies</text>
+  <text x="64" y="254" class="t3">Full-stack products · marketplaces · applied machine learning</text>
+  <text x="64" y="330" class="code">  stack: [<tspan class="str">'React'</tspan>, <tspan class="str">'FastAPI'</tspan>, <tspan class="str">'PostGIS'</tspan>, <tspan class="str">'Solidity'</tspan>, <tspan class="str">'ML'</tspan>],</text>
+  <text x="64" y="356" class="code">  <tspan class="fn">build</tspan>(<tspan class="str">'for Ethiopia'</tspan>) }<tspan class="cursor" fill="#2EB8A6">▍</tspan></text>
+
+  <!-- right: connected location pins -->
+  <g transform="translate(0,0)">
+    <path class="link" d="M820 120 Q900 90 990 150"/>
+    <path class="link" d="M990 150 Q1040 230 960 290"/>
+    <path class="link" d="M960 290 Q860 320 800 250"/>
+    <path class="link" d="M800 250 Q770 180 820 120"/>
+    <path class="link" d="M820 120 L960 290" opacity="0.4"/>
+    <path class="link" d="M990 150 L800 250" opacity="0.4"/>
+
+    <g>
+      <circle cx="820" cy="120" r="10" class="pulse"/>
+      <circle cx="990" cy="150" r="10" class="pulse d1"/>
+      <circle cx="960" cy="290" r="10" class="pulse d2"/>
+      <circle cx="800" cy="250" r="10" class="pulse d3"/>
+    </g>
+
+    <!-- pins -->
+    <g fill="#2EB8A6">
+      <path d="M820 96c-10 0-18 8-18 18 0 13 18 30 18 30s18-17 18-30c0-10-8-18-18-18z"/>
+      <path d="M990 126c-10 0-18 8-18 18 0 13 18 30 18 30s18-17 18-30c0-10-8-18-18-18z" fill="#FCDD09"/>
+      <path d="M960 266c-10 0-18 8-18 18 0 13 18 30 18 30s18-17 18-30c0-10-8-18-18-18z"/>
+      <path d="M800 226c-10 0-18 8-18 18 0 13 18 30 18 30s18-17 18-30c0-10-8-18-18-18z" fill="#82AAFF"/>
+    </g>
+    <g fill="#0B1220">
+      <circle cx="820" cy="114" r="6"/><circle cx="990" cy="144" r="6"/>
+      <circle cx="960" cy="284" r="6"/><circle cx="800" cy="244" r="6"/>
+    </g>
+
+    <!-- centre hub -->
+    <circle cx="895" cy="200" r="34" fill="#0F1B2E" stroke="#2EB8A6" stroke-width="2"/>
+    <text x="895" y="208" text-anchor="middle" style="font:700 22px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#F2F6FA">QEE</text>
+  </g>
+
+  <!-- brackets accent -->
+  <text x="1100" y="370" text-anchor="end" style="font:600 16px 'SFMono-Regular',Menlo,Consolas,monospace;fill:#3C5873">github.com/DevSurafel</text>
+</svg>
