@@ -13,7 +13,6 @@
 <p align="center">
   <a href="https://devsurafel.github.io"><img src="https://img.shields.io/badge/Portfolio-0D6E67?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/surafel-diriba"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://x.com/surafel_diriba"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="mailto:surafelbirha@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://devsurafel.github.io/assets/resume/Surafel_Resume.pdf"><img src="https://img.shields.io/badge/Résumé-555555?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Résumé"/></a>
 </p>
