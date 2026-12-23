@@ -35,17 +35,15 @@
       <h4>📍 QEE — location-based help marketplace</h4>
       Ask about any place in Ethiopia ("Is this shop open?", "Is the S25 in stock at Bole?") and
       someone nearby checks and answers with a voice note and a GPS-verified photo, for a small reward.
-      <br/><br/>
-      <sub><b>React Native (Expo) · Next.js · FastAPI · PostgreSQL + PostGIS · escrow ledger · 3 languages</b></sub>
-      <br/><sub><i>In development · private</i></sub>
+      <p><img src="https://img.shields.io/badge/React%20Native%20%28Expo%29-000020?style=flat-square&logo=expo&logoColor=white" alt="React Native (Expo)"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/PostgreSQL%20%2B%20PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL + PostGIS"/> <img src="https://img.shields.io/badge/escrow%20ledger-30363D?style=flat-square" alt="escrow ledger"/> <img src="https://img.shields.io/badge/3%20languages-30363D?style=flat-square" alt="3 languages"/></p>
+      <p><img src="https://img.shields.io/badge/In%20development-F59E0B?style=for-the-badge" alt="In development"/> <img src="https://img.shields.io/badge/Private%20repo-6B7280?style=for-the-badge&logo=github&logoColor=white" alt="Private repo"/></p>
     </td>
     <td width="50%" valign="top">
       <h4>🔗 DeFiLance — decentralized freelance marketplace</h4>
       Freelance jobs with smart-contract escrow, bidding, milestones, real-time chat, dispute
       resolution with evidence, on-chain reputation and Telegram notifications.
-      <br/><br/>
-      <sub><b>React · TypeScript · Solidity · Hardhat · Polygon · Supabase · IPFS</b></sub>
-      <br/><a href="https://de-fi-lance-beta.vercel.app">Live demo</a> · <a href="https://github.com/DevSurafel/DECENTRALIZED-MARKETPLACE">Code</a>
+      <p><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/> <img src="https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black" alt="Hardhat"/> <img src="https://img.shields.io/badge/Polygon-7B3FE4?style=flat-square&logo=polygon&logoColor=white" alt="Polygon"/> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black" alt="Supabase"/> <img src="https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=black" alt="IPFS"/></p>
+      <p><a href="https://de-fi-lance-beta.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-0D6E67?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"/></a> <a href="https://github.com/DevSurafel/DECENTRALIZED-MARKETPLACE"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
     </td>
   </tr>
   <tr>
@@ -53,17 +51,15 @@
       <h4>👁️ Deepfake detection (research)</h4>
       CNN-based deepfake detection using eye-blink patterns (eye-aspect-ratio features) with
       depthwise separable convolutions, evaluated on FaceForensics++.
-      <br/><br/>
-      <sub><b>Python · TensorFlow · OpenCV · computer vision</b></sub>
-      <br/><a href="https://github.com/DevSurafel/DEEPFAKE-DETECTOR">Code</a> · <a href="https://github.com/DevSurafel/EYE-BLINK-SCREENSHOT">Eye-blink tool</a>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/> <img src="https://img.shields.io/badge/computer%20vision-30363D?style=flat-square" alt="computer vision"/></p>
+      <p><a href="https://github.com/DevSurafel/DEEPFAKE-DETECTOR"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a> <a href="https://github.com/DevSurafel/EYE-BLINK-SCREENSHOT"><img src="https://img.shields.io/badge/Eye--blink%20tool-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Eye-blink tool"/></a></p>
     </td>
     <td width="50%" valign="top">
       <h4>📰 Fake news detection</h4>
       End-to-end ML pipeline: TF-IDF and speaker-credibility features, Random Forest and RoBERTa
       models, with real-time predictions served through FastAPI.
-      <br/><br/>
-      <sub><b>Python · scikit-learn · Transformers (RoBERTa) · FastAPI</b></sub>
-      <br/><a href="https://github.com/DevSurafel/FAKE-NEWS-DETECTOR">Code</a>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/Transformers%20%28RoBERTa%29-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers (RoBERTa)"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/></p>
+      <p><a href="https://github.com/DevSurafel/FAKE-NEWS-DETECTOR"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
     </td>
   </tr>
   <tr>
@@ -71,17 +67,15 @@
       <h4>👥 CodeTogether — collaborative code editor</h4>
       Real-time multi-user coding with live sync, multi-language execution, an integrated
       terminal, teacher-mode locking and a doubt chat.
-      <br/><br/>
-      <sub><b>Real-time web · WebSockets · code execution</b></sub>
-      <br/><a href="https://github.com/DevSurafel/CODE-TOGETHER">Code</a>
+      <p><img src="https://img.shields.io/badge/Real--time%20web-30363D?style=flat-square" alt="Real-time web"/> <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets"/> <img src="https://img.shields.io/badge/code%20execution-30363D?style=flat-square" alt="code execution"/></p>
+      <p><a href="https://github.com/DevSurafel/CODE-TOGETHER"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
     </td>
     <td width="50%" valign="top">
       <h4>🪙 BIRR — Telegram tap-to-earn game</h4>
       A Telegram Mini App with levels, referral rewards and an upgradeable boost economy,
       built for real-time play at scale.
-      <br/><br/>
-      <sub><b>Telegram Mini Apps · React · real-time backend</b></sub>
-      <br/><a href="https://github.com/DevSurafel/DIGITAL-BIRR">Code</a>
+      <p><img src="https://img.shields.io/badge/Telegram%20Mini%20Apps-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Mini Apps"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/real--time%20backend-30363D?style=flat-square" alt="real-time backend"/></p>
+      <p><a href="https://github.com/DevSurafel/DIGITAL-BIRR"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
     </td>
   </tr>
   <tr>
@@ -89,25 +83,23 @@
       <h4>⚙️ CPU scheduling simulator</h4>
       An interactive teaching tool that animates scheduling algorithms step by step, with queue
       views and performance metrics.
-      <br/><br/>
-      <sub><b>JavaScript · data visualisation · operating systems</b></sub>
-      <br/><a href="https://github.com/DevSurafel/OS-SCHEDULING-SIMULATOR">Code</a>
+      <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/data%20visualisation-30363D?style=flat-square" alt="data visualisation"/> <img src="https://img.shields.io/badge/operating%20systems-30363D?style=flat-square" alt="operating systems"/></p>
+      <p><a href="https://github.com/DevSurafel/OS-SCHEDULING-SIMULATOR"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
     </td>
     <td width="50%" valign="top">
       <h4>🤖 Automation & bots</h4>
       Telegram bots and listeners, content and post automation, and scraping APIs, built to run
       unattended in production.
-      <br/><br/>
-      <sub><b>Python · Node.js · Telegram Bot API · MongoDB</b></sub>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot API"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/></p>
     </td>
   </tr>
 </table>
 
-<p align="center"><a href="https://devsurafel.github.io">See everything on my portfolio →</a></p>
+<p align="center"><a href="https://devsurafel.github.io"><img src="https://img.shields.io/badge/See%20everything%20on%20my%20portfolio-0D6E67?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a></p>
 
 ### 🧰 Tech I work with
 
-<img src="https://raw.githubusercontent.com/dsnehasish74/dsnehasish74/main/techstack.gif" align="right" width="300" alt="Tech stack animation"/>
+<p align="center"><img src="https://raw.githubusercontent.com/dsnehasish74/dsnehasish74/main/techstack.gif" width="320" alt="Tech stack animation"/></p>
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,solidity&theme=light" alt="Languages"/><br/>
@@ -115,8 +107,6 @@
   <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,mysql,firebase,aws,docker,linux,githubactions&theme=light" alt="Data and infrastructure"/><br/>
   <img src="https://skillicons.dev/icons?i=tensorflow,opencv,git,postman&theme=light" alt="ML and tools"/>
 </p>
-
-<br clear="right"/>
 
 ---
 
