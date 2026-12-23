@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Surafel 👋</h1>
+<h1 align="center">Hi, I'm Surafel </h1>
 
 <p align="center">
   <a href="https://devsurafel.github.io">
