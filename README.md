@@ -74,8 +74,9 @@
     </td>
     <td width="50%" valign="top">
       <h4>🪙 BIRR — Telegram tap-to-earn game</h4>
-      A Telegram Mini App game with levels, referral rewards and an upgradeable boost
-      economy, with membership checks running server-side.
+      Built on the open <a href="https://github.com/steveyout/TapSwap">TapSwap clone</a> Mini App template. I added
+      server-validated taps and task claims, Firestore security rules, a real leaderboard and
+      stats, and fixed a dozen game bugs.
       <p><img src="https://img.shields.io/badge/Telegram%20Mini%20Apps-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Mini Apps"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/real--time%20backend-30363D?style=flat-square" alt="real-time backend"/></p>
       <p><a href="https://github.com/DevSurafel/DIGITAL-BIRR"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
     </td>
