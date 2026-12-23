@@ -103,14 +103,19 @@
 
 ### 🧰 Tech I work with
 
-<p align="center"><img src="https://raw.githubusercontent.com/dsnehasish74/dsnehasish74/main/techstack.gif" width="320" alt="Tech stack animation"/></p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,solidity&theme=light" alt="Languages"/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,angular,flutter,tailwind&theme=light" alt="Frameworks"/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,mysql,firebase,aws,docker,linux,githubactions&theme=light" alt="Data and infrastructure"/><br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,git,postman&theme=light" alt="ML and tools"/>
-</p>
+<table>
+  <tr>
+    <td width="60%" valign="middle">
+      <img src="https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,solidity&perline=7&theme=light" alt="Languages"/><br/>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,angular,flutter,tailwind&perline=7&theme=light" alt="Frameworks"/><br/>
+      <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,mysql,firebase,aws,docker,linux,githubactions&perline=7&theme=light" alt="Data and infrastructure"/><br/>
+      <img src="https://skillicons.dev/icons?i=tensorflow,opencv,git,postman&perline=7&theme=light" alt="ML and tools"/>
+    </td>
+    <td width="40%" valign="middle" align="center">
+      <img src="https://raw.githubusercontent.com/dsnehasish74/dsnehasish74/main/techstack.gif" width="300" alt="Tech stack animation"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
