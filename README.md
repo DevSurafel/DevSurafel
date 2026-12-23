@@ -25,7 +25,8 @@
 - 🎓 B.Tech in Computer Engineering, **Marwadi University**, India (2022–2026) · Study in India Scholar
 - 🚀 Founder of **QEE Technologies**, building location-based products for Ethiopia
 - 🔬 Research on **deepfake detection from physiological eye-blink patterns**
-- 💡 I like problems where software meets real-world trust: payments, escrow, verification and fraud
+- 💡 I build systems people can trust with their money and data: escrow, payments, identity verification and fraud prevention
+- 🛡️ I enjoy taking systems apart to see how they break: reverse-engineering APIs, hunting security bugs and hardening what I build
 
 ### 🌟 Featured projects
 
