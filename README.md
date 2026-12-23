@@ -56,8 +56,9 @@
     </td>
     <td width="50%" valign="top">
       <h4>📰 Fake news detection</h4>
-      End-to-end ML pipeline: TF-IDF and speaker-credibility features, Random Forest and RoBERTa
-      models, with real-time predictions served through FastAPI.
+      Built on <a href="https://github.com/mihail911/fake-news">mihail911/fake-news</a>. I ported it to
+      current libraries, fixed the prediction API and added a Telegram bot client, batch and health
+      endpoints, confidence scores and a 29-test CI suite.
       <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/Transformers%20%28RoBERTa%29-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers (RoBERTa)"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/></p>
       <p><a href="https://github.com/DevSurafel/FAKE-NEWS-DETECTOR"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
     </td>
@@ -65,15 +66,16 @@
   <tr>
     <td width="50%" valign="top">
       <h4>👥 CodeTogether — collaborative code editor</h4>
-      Real-time multi-user coding with live sync, multi-language execution, an integrated
-      terminal, teacher-mode locking and a doubt chat.
+      Built on <a href="https://github.com/vedant-jain03/code-board">CodeBoard</a>. I rebuilt the real-time
+      server (room state, host role, server-enforced lock), moved code execution server-side and
+      fixed sync, join and Docker issues.
       <p><img src="https://img.shields.io/badge/Real--time%20web-30363D?style=flat-square" alt="Real-time web"/> <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets"/> <img src="https://img.shields.io/badge/code%20execution-30363D?style=flat-square" alt="code execution"/></p>
       <p><a href="https://github.com/DevSurafel/CODE-TOGETHER"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
     </td>
     <td width="50%" valign="top">
       <h4>🪙 BIRR — Telegram tap-to-earn game</h4>
-      A Telegram Mini App with levels, referral rewards and an upgradeable boost economy,
-      built for real-time play at scale.
+      A Telegram Mini App game with levels, referral rewards and an upgradeable boost
+      economy, with membership checks running server-side.
       <p><img src="https://img.shields.io/badge/Telegram%20Mini%20Apps-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Mini Apps"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/real--time%20backend-30363D?style=flat-square" alt="real-time backend"/></p>
       <p><a href="https://github.com/DevSurafel/DIGITAL-BIRR"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
     </td>
@@ -81,9 +83,10 @@
   <tr>
     <td width="50%" valign="top">
       <h4>⚙️ CPU scheduling simulator</h4>
-      An interactive teaching tool that animates scheduling algorithms step by step, with queue
-      views and performance metrics.
-      <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/data%20visualisation-30363D?style=flat-square" alt="data visualisation"/> <img src="https://img.shields.io/badge/operating%20systems-30363D?style=flat-square" alt="operating systems"/></p>
+      Built on <a href="https://github.com/AhmadYahya97/OperatingSystemScheduling">a Birzeit University
+      course project</a>. I fixed its context-switch and exponential-averaging logic and added a
+      comparison engine, CSV CLI, Maven builds and 33 tests.
+      <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/JavaFX-30363D?style=flat-square" alt="JavaFX"/> <img src="https://img.shields.io/badge/operating%20systems-30363D?style=flat-square" alt="operating systems"/></p>
       <p><a href="https://github.com/DevSurafel/OS-SCHEDULING-SIMULATOR"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
     </td>
     <td width="50%" valign="top">
