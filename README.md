@@ -1,120 +1,119 @@
-  <h1>Hi, I'm Surafel</h1>
-    <h3>A Passionate Software Developer</h3>
-  <img src="https://github.com/DevSurafel/DevSurafel/assets/119774330/2ad203e1-f754-4ed7-8b31-b078517337f9"></p>
+<h1 align="center">Hi, I'm Surafel 👋</h1>
 
-
-<p align="left"> <a href="https://twitter.com/surafel_diriba_" target="blank"><img src="https://img.shields.io/twitter/follow/Surafel.Diriba1?logo=twitter&style=for-the-badge" alt="surafel_diriba" /></a> </p>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://x.com/SurafelDiriba1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="surafel_diriba" height="30" width="40" /></a>
-  <a href="https://linkedin.com/in/surafel-diriba" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="surafel_diriba" height="30" width="40" /></a>
-  <a href="https://fb.com/Surafel.Diriba1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="surafel" height="30" width="40" /></a>
+<p align="center">
+  <b>Software engineer · Founder of QEE Technologies</b><br/>
+  Full-stack products, marketplaces and applied machine learning
 </p>
 
-<h4 align="left">ABOUT ME:</h4>
-<ul align="left">
-  <li> Computer Engineering graduate from Marwadi University (2026)</b></li>
-  <li> Interested in Machine Learning, distributed systems, and scalable software infrastructure</b></li>
-  <li> Research focused on deepfake detection using physiological eye-blink patterns</b></li>
-  <li>👨‍💻 My Portfolio  <a href="https://devsurafel.github.io" target="_blank" rel="noopener noreferrer">devsurafel.gihub.io</a></li>
-  <li>📫 How to reach me: <a href="mailto:surafelbirha@gmail.com"><b>Contact</b></a></li>
-  <li>📄 Know about my experiences: <a href="https://devsurafel.github.io/assets/resume/Surafel_Resume.pdf" target="_blank" rel="noopener noreferrer"><b>Resume</b></a></li>
-</ul></p>
-
-<img src="https://raw.githubusercontent.com/dsnehasish74/dsnehasish74/main/techstack.gif" align="right"></p>
-
-<h3 align="left">👨‍💻 Languages and Tools:</h3>
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
+<p align="center">
+  <a href="https://devsurafel.github.io"><img src="https://img.shields.io/badge/Portfolio-0D6E67?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/surafel-diriba"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://x.com/SurafelDiriba1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="mailto:surafelbirha@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://devsurafel.github.io/assets/resume/Surafel_Resume.pdf"><img src="https://img.shields.io/badge/Résumé-555555?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Résumé"/></a>
 </p>
 
-<h3 align="left">🧰 Frameworks and Libraries:</h3>
-<p align="left">
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
-  <a href="https://angular.io" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/>
-  </a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-  </a>
+---
+
+### 👨‍💻 About me
+
+- 🎓 B.Tech in Computer Engineering, **Marwadi University**, India (2022–2026) · Study in India Scholar
+- 🚀 Founder of **QEE Technologies**, building location-based products for Ethiopia
+- 🔬 Research on **deepfake detection from physiological eye-blink patterns**
+- 💡 I like problems where software meets real-world trust: payments, escrow, verification and fraud
+
+### 🌟 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📍 QEE — location-based help marketplace</h4>
+      Ask about any place in Ethiopia ("Is this shop open?", "Is the S25 in stock at Bole?") and
+      someone nearby checks and answers with a voice note and a GPS-verified photo, for a small reward.
+      <br/><br/>
+      <sub><b>React Native (Expo) · Next.js · FastAPI · PostgreSQL + PostGIS · escrow ledger · 3 languages</b></sub>
+      <br/><sub><i>In development · private</i></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔗 DeFiLance — decentralized freelance marketplace</h4>
+      Freelance jobs with smart-contract escrow, bidding, milestones, real-time chat, dispute
+      resolution with evidence, on-chain reputation and Telegram notifications.
+      <br/><br/>
+      <sub><b>React · TypeScript · Solidity · Hardhat · Polygon · Supabase · IPFS</b></sub>
+      <br/><a href="https://de-fi-lance-beta.vercel.app">Live demo</a> · <a href="https://github.com/DevSurafel/DECENTRALIZED-MARKETPLACE">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>👁️ Deepfake detection (research)</h4>
+      CNN-based deepfake detection using eye-blink patterns (eye-aspect-ratio features) with
+      depthwise separable convolutions, evaluated on FaceForensics++.
+      <br/><br/>
+      <sub><b>Python · TensorFlow · OpenCV · computer vision</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📰 Fake news detection</h4>
+      End-to-end ML pipeline: TF-IDF and speaker-credibility features, Random Forest and RoBERTa
+      models, with real-time predictions served through FastAPI.
+      <br/><br/>
+      <sub><b>Python · scikit-learn · Transformers (RoBERTa) · FastAPI</b></sub>
+      <br/><a href="https://github.com/DevSurafel/FAKE-NEWS-DETECTOR">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>👥 CodeTogether — collaborative code editor</h4>
+      Real-time multi-user coding with live sync, multi-language execution, an integrated
+      terminal, teacher-mode locking and a doubt chat.
+      <br/><br/>
+      <sub><b>Real-time web · WebSockets · code execution</b></sub>
+      <br/><a href="https://github.com/DevSurafel/CODE-TOGETHER">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🪙 BIRR — Telegram tap-to-earn game</h4>
+      A Telegram Mini App with levels, referral rewards and an upgradeable boost economy,
+      built for real-time play at scale.
+      <br/><br/>
+      <sub><b>Telegram Mini Apps · React · real-time backend</b></sub>
+      <br/><a href="https://github.com/DevSurafel/DIGITAL-BIRR">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚙️ CPU scheduling simulator</h4>
+      An interactive teaching tool that animates scheduling algorithms step by step, with queue
+      views and performance metrics.
+      <br/><br/>
+      <sub><b>JavaScript · data visualisation · operating systems</b></sub>
+      <br/><a href="https://github.com/DevSurafel/OS-SCHEDULING-SIMULATOR">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 Automation & bots</h4>
+      Telegram bots and listeners, content and post automation, and scraping APIs, built to run
+      unattended in production.
+      <br/><br/>
+      <sub><b>Python · Node.js · Telegram Bot API · MongoDB</b></sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://devsurafel.github.io">See everything on my portfolio →</a></p>
+
+### 🧰 Tech I work with
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,solidity&theme=light" alt="Languages"/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,angular,flutter,tailwind&theme=light" alt="Frameworks"/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,mysql,firebase,aws,docker,linux,githubactions&theme=light" alt="Data and infrastructure"/><br/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,git,postman&theme=light" alt="ML and tools"/>
 </p>
 
-<h3 align="left">🗄️ Databases and Cloud Hosting:</h3>
-<p align="left">
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
-  </a>
-</p>
+### 📈 Activity
 
-<h3 align="left">💻 Software and tools:</h3>
-<p align="left">
-  <a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-  </a>
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/>
-  </a>
-  <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/>
-  </a>
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>
-  </a>
-</p>
+Much of my work lives in private repositories, so it isn't public, but it shows in my contribution graph:
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=devsurafel&show_icons=true&locale=en&layout=compact" alt="devsurafel" /></p>
+<img src="https://raw.githubusercontent.com/DevSurafel/devsurafel.github.io/main/Contributions.png" alt="GitHub contributions" width="100%"/>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=devsurafel&show_icons=true&locale=en" alt="devsurafel" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=devsurafel&" alt="devsurafel" /></p>
-
-## GitHub Activity
-
-Some of my projects are maintained in private repositories, so they are not publicly visible.  
-Their development activity is still reflected in the contribution graph below.
-
-![GitHub Contributions](https://github.com/DevSurafel/devsurafel.github.io/blob/main/Contributions.png)
+<p align="center"><i>Open to collaborations, research conversations and interesting problems — say hi.</i></p>
