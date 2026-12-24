@@ -43,7 +43,7 @@
       Freelance jobs with smart-contract escrow, bidding, milestones, real-time chat, dispute
       resolution with evidence, on-chain reputation and Telegram notifications.
       <p><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/> <img src="https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black" alt="Hardhat"/> <img src="https://img.shields.io/badge/Polygon-7B3FE4?style=flat-square&logo=polygon&logoColor=white" alt="Polygon"/> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black" alt="Supabase"/> <img src="https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=black" alt="IPFS"/></p>
-      <p><a href="https://devsurafel.github.io/go/?to=defilance-demo&amp;from=github"><img src="https://img.shields.io/badge/Live%20demo-0D6E67?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"/></a> <a href="https://github.com/DevSurafel/defilance"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
+      <p><a href="https://github.com/DevSurafel/defilance"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
     </td>
   </tr>
   <tr>
