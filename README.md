@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Surafel </h1>
 
 <p align="center">
-  <a href="https://devsurafel.github.io">
+  <a href="https://devsurafel.github.io/?utm_source=github">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2EB8A6&center=true&vCenter=true&width=620&lines=Software+Engineer;Founder+of+QEE+Technologies;Full-stack+%C2%B7+Marketplaces+%C2%B7+Applied+ML;Building+products+people+trust" alt="Software Engineer · Founder of QEE Technologies · Full-stack · Applied ML"/>
   </a>
 </p>
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://devsurafel.github.io"><img src="https://img.shields.io/badge/Portfolio-0D6E67?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://devsurafel.github.io/?utm_source=github"><img src="https://img.shields.io/badge/Portfolio-0D6E67?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/surafel-diriba"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:surafelbirha@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://devsurafel.github.io/assets/resume/Surafel_Resume.pdf"><img src="https://img.shields.io/badge/Résumé-555555?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Résumé"/></a>
@@ -99,7 +99,7 @@
   </tr>
 </table>
 
-<p align="center"><a href="https://devsurafel.github.io"><img src="https://img.shields.io/badge/See%20everything%20on%20my%20portfolio-0D6E67?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a></p>
+<p align="center"><a href="https://devsurafel.github.io/?utm_source=github"><img src="https://img.shields.io/badge/See%20everything%20on%20my%20portfolio-0D6E67?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a></p>
 
 ### 🧰 Tech I work with
 
