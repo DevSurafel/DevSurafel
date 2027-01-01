@@ -45,9 +45,6 @@ CARDS = [
     ("cpu", "⚙️", "CPU scheduling simulator", "Built on a Birzeit University course project",
      "I fixed its context-switch and exponential-averaging logic and added a comparison engine, CSV CLI, Maven builds and 33 tests.",
      ["Java", "JavaFX", "Operating systems"], "Code"),
-    ("bots", "🤖", "Automation & bots", "Built to run unattended in production",
-     "Telegram bots and listeners, content and post automation, and scraping APIs.",
-     ["Python", "Node.js", "Telegram Bot API", "MongoDB"], "Portfolio"),
 ]
 
 # The "Tech I work with" panel: group, icons in tech/
