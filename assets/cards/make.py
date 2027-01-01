@@ -1,10 +1,14 @@
 """Draws the project cards in the profile README.
 
 Edit CARDS (and BADGES for a new technology), then run:  pip install playwright && python assets/cards/make.py
-Needs Google Chrome. Writes <name>-light.png and <name>-dark.png next to this file.
-Cards that sit side by side get the same height. Logos are from simple-icons (CC0).
+Needs Google Chrome. Each picture's name ends in a code made from its content, and the README is
+updated to match, so browsers never show an old saved card beside a new one.
+Cards that sit side by side get the same height. Badge logos are from simple-icons (CC0), tech icons from devicon (MIT).
 """
+import base64
+import hashlib
 import json
+import re
 from html import escape
 from pathlib import Path
 
@@ -47,6 +51,14 @@ CARDS = [
     ("bots", "🤖", "Automation & bots", "Built to run unattended in production",
      "Telegram bots and listeners, content and post automation, and scraping APIs.",
      ["Python", "Node.js", "Telegram Bot API", "MongoDB"], "Portfolio"),
+]
+
+# The "Tech I work with" panel: group, icons in tech/
+TECH = [
+    ("Languages", "typescript javascript python java c cplusplus solidity"),
+    ("Frameworks", "react nextjs nodejs express fastapi flask angular flutter tailwindcss"),
+    ("Data & cloud", "postgresql supabase mongodb mysql firebase amazonwebservices docker linux githubactions"),
+    ("ML & tools", "tensorflow opencv git postman"),
 ]
 
 # technology: background, logo in logos.json, text colour. Anything not listed is a plain grey badge.
@@ -103,6 +115,48 @@ def page(card, theme, height=None):
 <div class=tag>{escape(tag)}</div></div></div><p>{escape(text)}</p><div class=chips>{"".join(map(badge, tech))}</div></div></div>"""
 
 
+TECH_CSS = """
+.tech .card{padding:0 20px;border-radius:12px}
+.group{display:flex;align-items:center;flex:1}
+.group+.group{border-top:1px solid var(--line)}
+.label{width:104px;font-size:13.5px;font-weight:600;color:var(--accent)}
+.icons{display:flex;gap:8px}
+.icons i{width:32px;height:32px;border-radius:8px;background:#f6f8fa;border:1px solid var(--line);display:grid;place-items:center}
+.dark .icons i{background:#e9eff1;border-color:transparent}
+.icons img{width:21px;height:21px;display:block}
+.wide{width:510px!important;height:285px;padding:0 8px 0 0!important}
+.narrow .group{display:block;padding:12px 0 14px}
+.narrow .label{margin-bottom:8px}
+.narrow .icons{gap:6.5px}
+"""
+
+
+def tech_page(theme, shape):
+    def icon(name):
+        data = base64.b64encode((HERE / "tech" / f"{name}.svg").read_bytes()).decode()
+        return f'<i><img src="data:image/svg+xml;base64,{data}"></i>'
+    groups = "".join(f"<div class=group><div class=label>{escape(label)}</div><div class=icons>{''.join(map(icon, names.split()))}</div></div>"
+                     for label, names in TECH)
+    return f"""<meta charset=utf-8><style>{CSS}{TECH_CSS}</style><div id=c class="{theme} tech {shape}"><div class=card>{groups}</div></div>"""
+
+
+def save(tab, name, html):
+    """Draw one picture, delete its older version and point the README at the new one."""
+    tab.set_content(html)
+    data = tab.locator("#c").screenshot(omit_background=True)
+    new = f"{name}-{hashlib.sha256(data).hexdigest()[:8]}.png"
+    pattern = re.compile(re.escape(name) + r"(-[0-9a-f]{8})?\.png")
+    for old in HERE.glob(f"{name}*.png"):
+        if pattern.fullmatch(old.name):
+            old.unlink()
+    (HERE / new).write_bytes(data)
+    readme = HERE.parent.parent / "README.md"
+    text, count = re.subn(r"(?<=assets/cards/)" + pattern.pattern, new, readme.read_text())
+    if not count:
+        raise SystemExit(f"README.md does not use assets/cards/{name}.png yet, add it first")
+    readme.write_text(text)
+
+
 with sync_playwright() as p:
     browser = p.chromium.launch(channel="chrome")
     tab = browser.new_page(device_scale_factor=2.5)
@@ -114,9 +168,10 @@ with sync_playwright() as p:
     for i in range(0, len(CARDS), 2):
         pair = CARDS[i:i + 2]
         height = max(map(natural, pair))
-        print(height, *(c[0] for c in pair))
         for card in pair:
             for theme in ("light", "dark"):
-                tab.set_content(page(card, theme, height))
-                tab.locator("#c").screenshot(path=HERE / f"{card[0]}-{theme}.png", omit_background=True)
+                save(tab, f"{card[0]}-{theme}", page(card, theme, height))
+    for theme in ("light", "dark"):
+        for shape in ("wide", "narrow"):
+            save(tab, f"tech-{shape}-{theme}", tech_page(theme, shape))
     browser.close()
