@@ -21,7 +21,7 @@ CARDS = [
     ("reallyyou", "reallyyou.svg", "ReallyYou", "Confirm the request, not the voice",
      "An open protocol and app against deepfake scams. When a caller asks for money, it asks the real person, on their own phone, to confirm that exact request. Early version, not yet audited.",
      ["TypeScript", "React Native", "FastAPI", "End-to-end encryption", "ProVerif"], "Code"),
-    ("slopshield", "🔎", "SlopShield", "Verify before you read",
+    ("slopshield", "slopshield.svg", "SlopShield", "Verify before you read",
      "Open-source triage for security bug reports. Checks each claim against the actual code, reproduces the crash in a sandbox and finds the commit that caused it. Early version.",
      ["Python", "FastAPI", "Docker sandbox", "GitHub App", "git bisect"], "Code"),
     ("qee", "📍", "QEE", "Location-based help marketplace",
