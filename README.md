@@ -31,6 +31,16 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h4>✅ ReallyYou — confirm the request, not the voice</h4>
+      An open protocol and app against deepfake scams. When someone calls and asks for money, ReallyYou asks the
+      real person, on their own phone, to confirm that exact request. Includes a phone app, an encrypted relay,
+      Slack and Telegram bots, a developer SDK and formally checked protocol models. Early version, not yet audited.
+      <p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/React%20Native%20%28Expo%29-000020?style=flat-square&logo=expo&logoColor=white" alt="React Native (Expo)"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/end--to--end%20encryption-30363D?style=flat-square" alt="end-to-end encryption"/> <img src="https://img.shields.io/badge/ProVerif-30363D?style=flat-square" alt="ProVerif"/></p>
+      <p><a href="https://github.com/DevSurafel/reallyyou"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>📍 QEE — location-based help marketplace</h4>
       Ask about any place in Ethiopia ("Is this shop open?", "Is the S25 in stock at Bole?") and
