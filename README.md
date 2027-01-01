@@ -2,12 +2,12 @@
 
 <p align="center">
   <a href="https://devsurafel.github.io/?utm_source=github">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2EB8A6&center=true&vCenter=true&width=620&lines=Software+Engineer;Founder+of+QEE+Technologies;Full-stack+%C2%B7+Marketplaces+%C2%B7+Applied+ML;Building+products+people+trust" alt="Software Engineer · Founder of QEE Technologies · Full-stack · Applied ML"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2EB8A6&center=true&vCenter=true&width=620&lines=Software+Engineer;Security+and+anti-scam+tools;Applied+ML+%C2%B7+Deepfake+detection;Building+products+people+trust" alt="Software Engineer · Security and anti-scam tools · Applied ML · Deepfake detection"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="Surafel Diriba, software engineer and founder of QEE Technologies" width="100%"/>
+  <img src="assets/cards/banner-f1ae9fe1.svg" alt="Surafel Diriba, software engineer. I build tools that catch scams, deepfakes and fake bug reports." width="100%"/>
 </p>
 
 <p align="center">
