@@ -12,6 +12,9 @@ HERE = Path(__file__).parent
 
 # name, icon, title, tagline, description, technologies, link label
 CARDS = [
+    ("baitline", "🎣", "Baitline", "Let AI answer the scammers",
+     "Self-hosted AI characters that keep scammers talking and write down the websites, wallets and numbers they give away. Never makes first contact. Early version, not yet tried on real scammers.",
+     ["Python", "FastAPI", "React", "PostgreSQL", "Voice AI", "Telegram"], "View code"),
     ("reallyyou", "✅", "ReallyYou", "Confirm the request, not the voice",
      "An open protocol and app against deepfake scams. When a caller asks for money, it asks the real person, on their own phone, to confirm that exact request. Early version, not yet audited.",
      ["TypeScript", "React Native", "FastAPI", "End-to-end encryption", "ProVerif"], "View code"),
