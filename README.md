@@ -50,10 +50,10 @@
 
 ### 🧰 Tech I work with
 
-<!-- Two columns on a wide screen, stacked on a phone. The icons come from assets/cards/make.py -->
+<!-- Two columns on a wide screen, stacked on a phone. Icons: assets/cards/make.py. Animation: assets/cards/animation.py -->
 <p align="center">
-  <picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/cards/tech-narrow-dark-880562a8.png"/><source media="(max-width: 767px)" srcset="assets/cards/tech-narrow-light-56d5b9eb.png"/><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tech-wide-dark-e6704954.png"/><img src="assets/cards/tech-wide-light-42a6e780.png" width="510" alt="Languages: TypeScript, JavaScript, Python, Java, C, C++, Solidity. Frameworks: React, Next.js, Node.js, Express, FastAPI, Flask, Angular, Flutter, Tailwind CSS. Data and cloud: PostgreSQL, Supabase, MongoDB, MySQL, Firebase, AWS, Docker, Linux, GitHub Actions. ML and tools: TensorFlow, OpenCV, Git, Postman."/></picture>
-  <img src="https://raw.githubusercontent.com/dsnehasish74/dsnehasish74/main/techstack.gif" width="300" alt="Animation of a computer with code and technology logos"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tech-dark-467a10f3.png"/><img src="assets/cards/tech-light-403e96c6.png" width="410" alt="Languages: TypeScript, JavaScript, Python, Java, C, C++, Solidity. Frameworks: React, Next.js, Node.js, Express, FastAPI, Flask, Angular, Flutter, Tailwind CSS. Data and cloud: PostgreSQL, Supabase, MongoDB, MySQL, Firebase, AWS, Docker, Linux, GitHub Actions. ML and tools: TensorFlow, OpenCV, Git, Postman."/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/workspace-dark-ea4c2dc0.gif"/><img src="assets/cards/workspace-light-0b7191c6.gif" width="410" alt="Animation of a workspace: code being typed on a monitor, a server, a phone and floating technology logos"/></picture>
 </p>
 
 ---
