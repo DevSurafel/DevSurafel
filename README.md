@@ -41,6 +41,18 @@
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <h4>🔎 SlopShield — verify before you read</h4>
+      Open-source triage for security bug reports. Maintainers get more reports than they can read, and most
+      turn out not to be real vulnerabilities. SlopShield checks each claim against the actual code, reproduces
+      the crash in a locked-down sandbox and finds the commit that caused it, then gives the maintainer one page
+      of evidence. Works without an LLM. Early version.
+      <p><a href="https://github.com/DevSurafel/slopshield"><img src="https://raw.githubusercontent.com/DevSurafel/slopshield/main/docs/images/hero-dark.png" alt="SlopShield shows the size check that a report says is missing" width="100%"/></a></p>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/Docker%20sandbox-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker sandbox"/> <img src="https://img.shields.io/badge/GitHub%20App-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub App"/> <img src="https://img.shields.io/badge/static%20analysis-30363D?style=flat-square" alt="static analysis"/> <img src="https://img.shields.io/badge/git%20bisect-30363D?style=flat-square" alt="git bisect"/></p>
+      <p><a href="https://github.com/DevSurafel/slopshield"><img src="https://img.shields.io/badge/Code-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>📍 QEE — location-based help marketplace</h4>
       Ask about any place in Ethiopia ("Is this shop open?", "Is the S25 in stock at Bole?") and
