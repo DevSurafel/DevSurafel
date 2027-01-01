@@ -50,10 +50,10 @@
 ### 🧰 Tech I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,solidity&perline=7&theme=light" alt="Languages"/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,angular,flutter,tailwind&perline=7&theme=light" alt="Frameworks"/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,mysql,firebase,aws,docker,linux,githubactions&perline=7&theme=light" alt="Data and infrastructure"/><br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,git,postman&perline=7&theme=light" alt="ML and tools"/><br/>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,solidity&perline=9&theme=light" alt="Languages"/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,angular,flutter,tailwind&perline=9&theme=light" alt="Frameworks"/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,mysql,firebase,aws,docker,linux,githubactions&perline=9&theme=light" alt="Data and infrastructure"/><br/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,git,postman&perline=9&theme=light" alt="ML and tools"/><br/>
   <img src="https://raw.githubusercontent.com/dsnehasish74/dsnehasish74/main/techstack.gif" width="300" alt="Tech stack animation"/>
 </p>
 
