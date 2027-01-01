@@ -6,15 +6,12 @@ updated to match, so browsers never show an old saved card beside a new one.
 Cards that sit side by side get the same height. Badge logos are from simple-icons (CC0), tech icons from devicon (MIT).
 """
 import base64
-import hashlib
 import json
-import re
 from html import escape
-from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-HERE = Path(__file__).parent
+from common import HERE, store
 
 # name, icon (an emoji, or a file in icons/), title, tagline, description, technologies, link label
 CARDS = [
@@ -124,45 +121,30 @@ def page(card, theme, height=None):
 
 
 TECH_CSS = """
-.tech .card{padding:0 20px;border-radius:12px}
-.group{display:flex;align-items:center;flex:1}
+#c.tech{height:346px}
+.tech .card{padding:0 20px;justify-content:space-around}
+.group{padding:12px 0 14px}
 .group+.group{border-top:1px solid var(--line)}
-.label{width:104px;font-size:13.5px;font-weight:600;color:var(--accent)}
-.icons{display:flex;gap:8px}
+.label{margin-bottom:8px;font-size:13.5px;font-weight:600;color:var(--accent)}
+.icons{display:flex;gap:6.5px}
 .icons i{width:32px;height:32px;border-radius:8px;background:#f6f8fa;border:1px solid var(--line);display:grid;place-items:center}
 .dark .icons i{background:#e9eff1;border-color:transparent}
 .icons img{width:21px;height:21px;display:block}
-.wide{width:510px!important;height:285px;padding:0 8px 0 0!important}
-.narrow .group{display:block;padding:12px 0 14px}
-.narrow .label{margin-bottom:8px}
-.narrow .icons{gap:6.5px}
 """
 
 
-def tech_page(theme, shape):
+def tech_page(theme):
     def icon(name):
         data = base64.b64encode((HERE / "tech" / f"{name}.svg").read_bytes()).decode()
         return f'<i><img src="data:image/svg+xml;base64,{data}"></i>'
     groups = "".join(f"<div class=group><div class=label>{escape(label)}</div><div class=icons>{''.join(map(icon, names.split()))}</div></div>"
                      for label, names in TECH)
-    return f"""<meta charset=utf-8><style>{CSS}{TECH_CSS}</style><div id=c class="{theme} tech {shape}"><div class=card>{groups}</div></div>"""
+    return f"""<meta charset=utf-8><style>{CSS}{TECH_CSS}</style><div id=c class="{theme} tech"><div class=card>{groups}</div></div>"""
 
 
 def save(tab, name, html):
-    """Draw one picture, delete its older version and point the README at the new one."""
     tab.set_content(html)
-    data = tab.locator("#c").screenshot(omit_background=True)
-    new = f"{name}-{hashlib.sha256(data).hexdigest()[:8]}.png"
-    pattern = re.compile(re.escape(name) + r"(-[0-9a-f]{8})?\.png")
-    for old in HERE.glob(f"{name}*.png"):
-        if pattern.fullmatch(old.name):
-            old.unlink()
-    (HERE / new).write_bytes(data)
-    readme = HERE.parent.parent / "README.md"
-    text, count = re.subn(r"(?<=assets/cards/)" + pattern.pattern, new, readme.read_text())
-    if not count:
-        raise SystemExit(f"README.md does not use assets/cards/{name}.png yet, add it first")
-    readme.write_text(text)
+    store(name, tab.locator("#c").screenshot(omit_background=True))
 
 
 with sync_playwright() as p:
@@ -180,6 +162,5 @@ with sync_playwright() as p:
             for theme in ("light", "dark"):
                 save(tab, f"{card[0]}-{theme}", page(card, theme, height))
     for theme in ("light", "dark"):
-        for shape in ("wide", "narrow"):
-            save(tab, f"tech-{shape}-{theme}", tech_page(theme, shape))
+        save(tab, f"tech-{theme}", tech_page(theme))
     browser.close()
