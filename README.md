@@ -44,8 +44,6 @@
   <a href="https://devsurafel.github.io/?utm_source=github"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/bots-dark-b7675223.png"/><img src="assets/cards/bots-light-91de1506.png" width="410" alt="Automation &amp; bots: Built to run unattended in production. Telegram bots and listeners, content and post automation, and scraping APIs. Python, Node.js, Telegram Bot API, MongoDB."/></picture></a>
 </p>
 
-<p align="center"><sub>Original projects I built on: <a href="https://github.com/mihail911/fake-news">fake-news</a> · <a href="https://github.com/vedant-jain03/code-board">CodeBoard</a> · <a href="https://github.com/steveyout/TapSwap">TapSwap clone</a> · <a href="https://github.com/AhmadYahya97/OperatingSystemScheduling">Birzeit course project</a><br/>Also from the deepfake research: <a href="https://github.com/DevSurafel/blink-gesture-control">eye-blink tool</a></sub></p>
-
 <p align="center"><a href="https://devsurafel.github.io/?utm_source=github"><img src="https://img.shields.io/badge/See%20everything%20on%20my%20portfolio-0D6E67?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a></p>
 
 ### 🧰 Tech I work with
