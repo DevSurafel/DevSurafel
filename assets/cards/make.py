@@ -16,12 +16,12 @@ from playwright.sync_api import sync_playwright
 
 HERE = Path(__file__).parent
 
-# name, icon, title, tagline, description, technologies, link label
+# name, icon (an emoji, or a file in icons/), title, tagline, description, technologies, link label
 CARDS = [
     ("baitline", "🎣", "Baitline", "Let AI answer the scammers",
      "Self-hosted AI characters that keep scammers talking and write down the websites, wallets and numbers they give away. Never makes first contact. Early version, not yet tried on real scammers.",
      ["Python", "FastAPI", "React", "PostgreSQL", "Voice AI", "Telegram"], "Code"),
-    ("reallyyou", "✅", "ReallyYou", "Confirm the request, not the voice",
+    ("reallyyou", "reallyyou.svg", "ReallyYou", "Confirm the request, not the voice",
      "An open protocol and app against deepfake scams. When a caller asks for money, it asks the real person, on their own phone, to confirm that exact request. Early version, not yet audited.",
      ["TypeScript", "React Native", "FastAPI", "End-to-end encryption", "ProVerif"], "Code"),
     ("slopshield", "🔎", "SlopShield", "Verify before you read",
@@ -88,6 +88,7 @@ body{background:transparent;font-family:Inter,"Segoe UI",Helvetica,Arial,"Noto C
 .card{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column}
 .top{display:flex;gap:10px;align-items:center}
 .icon{width:36px;height:36px;flex:none;border-radius:8px;background:var(--chip);display:grid;place-items:center;font-size:19px}
+.icon img{width:36px;height:36px;border-radius:8px;display:block}
 .name{flex:1;min-width:0}
 .line{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 h2{font-size:17.5px;line-height:1.25;font-weight:700}
@@ -106,12 +107,19 @@ def badge(tech):
     return f'<span style="background:{back};color:{ink}">{svg}{escape(tech)}</span>'
 
 
+def picture(icon):
+    if not icon.endswith(".svg"):
+        return icon
+    data = base64.b64encode((HERE / "icons" / icon).read_bytes()).decode()
+    return f'<img src="data:image/svg+xml;base64,{data}">'
+
+
 def page(card, theme, height=None):
     _, icon, title, tag, text, tech, go = card
     size = f"height:{height}px" if height else ""
     arrow = "" if "private" in go else " →"
     return f"""<meta charset=utf-8><style>{CSS}</style><div id=c class={theme} style="{size}"><div class=card>
-<div class=top><div class=icon>{icon}</div><div class=name><div class=line><h2>{escape(title)}</h2><div class=go>{go}{arrow}</div></div>
+<div class=top><div class=icon>{picture(icon)}</div><div class=name><div class=line><h2>{escape(title)}</h2><div class=go>{go}{arrow}</div></div>
 <div class=tag>{escape(tag)}</div></div></div><p>{escape(text)}</p><div class=chips>{"".join(map(badge, tech))}</div></div></div>"""
 
 
